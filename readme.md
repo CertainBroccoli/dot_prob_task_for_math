@@ -1,5 +1,6 @@
 The Dot-Probe task
 -------------------
+This is a dot-probe task for math. This project is eddited from the project The Dot-Probe task.The material used comes from Attentional bias in math anxiety（Rubinsten et.,2015).
 
 The Dot-Probe task is a measure of attentional bias towards stimuli. It was first described by MacLeod et al. (1986).  This demo is based on a paper by Putwain et al. (2011), which aimed to measure attentional bias towards exam related stimuli (Note that because this study was based in the UK this includes UK specific terms e.g. "GCSE").
 
